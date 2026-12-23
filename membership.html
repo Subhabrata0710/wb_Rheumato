@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Membership | WBSPR</title>
+  <meta name="description" content="Join the society">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="nav-placeholder"></div>
+  <header class="page-header"><div class="container"><h1>Membership</h1><div class="divider"></div><p>Join the society</p></div></header>
+  <main>
+<section class="section"><div class="container"><div class="section-header"><h2>About Membership</h2><div class="divider"></div></div>
+<div class="grid-3">
+<div class="card"><h3>Who can become a member?</h3><p class="text-muted">Details to be announced</p></div>
+<div class="card"><h3>Eligibility</h3><p class="text-muted">Details to be announced</p></div>
+<div class="card"><h3>Categories</h3><p class="text-muted">Subject to approval by the society</p></div>
+<div class="card"><h3>Benefits</h3><p class="text-muted">Details to be announced</p></div>
+<div class="card"><h3>Renewal</h3><p class="text-muted">Details to be announced</p></div>
+<div class="card"><h3>Member Directory</h3><p class="text-muted">Members listed with consent: coming soon</p></div>
+<div class="card"><h3>Member Announcements</h3><p class="text-muted">Coming soon</p></div>
+</div>
+</div></section>
+<section class="section section-alt" id="apply"><div class="container"><div class="section-header"><h2>Membership Application</h2><div class="divider"></div></div>
+<div class="card card-premium" style="max-width:640px;margin:0 auto"><form id="contact-form" onsubmit="submitContactForm(event)">
+<input type="hidden" id="contact-subject" value="Membership application">
+<div class="form-group"><label for="contact-name">Your Name *</label><input id="contact-name" class="form-control" required></div>
+<div class="form-group"><label for="contact-email">Email Address *</label><input type="email" id="contact-email" class="form-control" required></div>
+<div class="form-group"><label for="contact-phone">Phone Number *</label><input type="tel" id="contact-phone" class="form-control" required></div>
+<div class="form-group"><label for="contact-message">Qualification, designation and institution *</label><textarea id="contact-message" class="form-control" rows="4" required></textarea></div>
+<button type="submit" id="contact-btn" class="btn btn-primary w-100">Submit Application</button></form></div>
+</div></section>
+
+  </main>
+  <div id="footer-placeholder"></div>
+  <div class="loader-overlay"><div class="loader-spinner"></div><div class="loader-text">Loading</div></div>
+  <script src="script.js"></script>
+</body>
+</html>
